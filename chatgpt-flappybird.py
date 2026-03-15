@@ -1,4 +1,4 @@
-# This game code is generated completely using ChatGPT
+# Coded using ChatGPT
 
 import pygame
 import random
